@@ -21,8 +21,8 @@ email = "ahsan@example.com"
 
 [project.urls]
 Homepage = "https://osint.ahsan-tariq-ai.xyz"
-Repository = "https://github.com/ahsan-tariq/llama-index-tools-osint"
-Issues = "https://github.com/ahsan-tariq/llama-index-tools-osint/issues"
+Repository = "https://github.com/ahsan3274/llama-index-tools-osint"
+Issues = "https://github.com/ahsan3274/llama-index-tools-osint/issues"
 
 [tool.hatch.build.targets.sdist]
 include = ["llama_index/"]
