@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llama-index-tools-osint"
+version = "0.1.0"
+description = "OSINT intelligence platform integration for LlamaIndex — 15-category intelligence reports, domain recon, and social media lookup"
+requires-python = ">=3.10,<4.0"
+license = "MIT"
+readme = "README.md"
+keywords = ["osint", "intelligence", "recon", "social media", "threat intelligence", "geopolitics"]
+dependencies = [
+    "llama-index-core>=0.13.0,<0.15",
+    "requests>=2.31.0",
+]
+
+[[project.authors]]
+name = "ahsan-tariq"
+email = "ahsan@example.com"
+
+[project.urls]
+Homepage = "https://osint.ahsan-tariq-ai.xyz"
+Repository = "https://github.com/ahsan-tariq/llama-index-tools-osint"
+Issues = "https://github.com/ahsan-tariq/llama-index-tools-osint/issues"
+
+[tool.hatch.build.targets.sdist]
+include = ["llama_index/"]
+exclude = ["**/BUILD"]
+
+[tool.hatch.build.targets.wheel]
+include = ["llama_index/"]
+exclude = ["**/BUILD"]
+
+[tool.llamahub]
+contains_example = false
+import_path = "llama_index.tools.osint"
+
+[tool.llamahub.class_authors]
+OSINTToolSpec = "ahsan-tariq"
+
+[dependency-groups]
+dev = [
+    "pytest>=7.2.1",
+    "pytest-mock>=3.11.1",
+    "pytest-cov>=6.1.1",
+    "mypy==0.991",
+    "ruff==0.11.11",
+    "pre-commit==3.2.0",
+    "types-requests>=2.31.0",
+]
